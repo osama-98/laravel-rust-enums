@@ -1,0 +1,16 @@
+{
+    "order_statuses": {
+        "pending": "Pending",
+        "pending_short": "Pend.",
+        "in_transit": "In transit",
+        "delivered": "Delivered :count times"
+    },
+    "course_statuses": {
+        "draft": "Draft",
+        "draft_description": ":name is currently in draft mode.",
+        "pending": "Pending",
+        "pending_description": ":name is currently pending review.",
+        "published": "Published",
+        "published_description": "Your post has been published."
+    }
+}

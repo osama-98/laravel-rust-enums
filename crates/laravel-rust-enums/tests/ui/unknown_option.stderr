@@ -1,0 +1,5 @@
+error: unknown `enums` option; expected `key` or `namespace`
+ --> tests/ui/unknown_option.rs:2:9
+  |
+2 | #[enums(prefix = "x")]
+  |         ^^^^^^

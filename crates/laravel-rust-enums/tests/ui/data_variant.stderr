@@ -1,0 +1,5 @@
+error: `Cases` requires fieldless variants
+ --> tests/ui/data_variant.rs:3:11
+  |
+3 |     Circle(u32),
+  |           ^^^^^

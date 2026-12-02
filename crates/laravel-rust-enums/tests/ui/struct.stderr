@@ -1,0 +1,5 @@
+error: `Cases` can only be derived for enums
+ --> tests/ui/struct.rs:2:8
+  |
+2 | struct Status;
+  |        ^^^^^^

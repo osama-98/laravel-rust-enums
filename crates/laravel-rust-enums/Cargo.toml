@@ -1,0 +1,39 @@
+[package]
+name = "laravel-rust-enums"
+description = "Translatable enums for Laravel Rust: labels per locale, select options, and case helpers."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["laravel", "enum", "translation", "i18n", "localization"]
+categories = ["web-programming", "internationalization", "localization"]
+include = ["src/**", "stubs/**", "Cargo.toml", "LICENSE.md"]
+
+[lib]
+name = "laravel_enums"
+
+[features]
+## `random()` and `random_except()` on every `Cases` enum.
+rand = ["dep:rand"]
+
+[dependencies]
+laravel-rust-enums-macros.workspace = true
+laravel-rust.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+rand = { workspace = true, optional = true }
+
+[dev-dependencies]
+laravel-rust = { workspace = true, features = ["database-sqlite"] }
+tempfile.workspace = true
+trybuild.workspace = true
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints]
+workspace = true

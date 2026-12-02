@@ -1,0 +1,14 @@
+{
+    "order_statuses": {
+        "pending": "قيد الانتظار",
+        "in_transit": "قيد الشحن"
+    },
+    "course_statuses": {
+        "draft": "مسودة",
+        "draft_description": ":name في وضع المسودة حاليًا.",
+        "pending": "قيد المراجعة",
+        "pending_description": ":name قيد المراجعة حاليًا.",
+        "published": "منشور",
+        "published_description": "تم نشر المنشور."
+    }
+}
